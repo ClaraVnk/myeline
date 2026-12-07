@@ -55,4 +55,6 @@ KDF). Until then it stays to avoid bricking pre-migration secrets.
 
 ## Reporting
 
-Security issues: **hello@myeline.io**.
+Security issues: open a [GitHub issue](https://github.com/ClaraVnk/myeline/issues)
+asking for a private contact channel, **without** any details of the
+vulnerability.

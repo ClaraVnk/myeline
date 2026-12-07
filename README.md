@@ -97,7 +97,7 @@ answer.
 This repository is the **open-source, self-host edition** (AGPL-3.0). It runs
 entirely on your own infrastructure and is designed for a single user. The UI
 ships in **French** and **English**, with a dark/light theme. See
-[Open-core](#-open-core) for how it relates to the hosted edition.
+[Open-core](#-open-core) for the project's scope.
 
 ---
 
@@ -322,10 +322,11 @@ Yes — use the bundled `ollama` service for both embedding and synthesis. After
 the initial model pull, no outbound calls are required (an air-gapped host can
 pre-seed the models).
 
-**How is this different from the hosted edition?**
-This repo is single-user and self-hosted. The hosted edition (myeline.io) adds
-multi-tenant features — organisations, OIDC SSO, billing, enterprise deployment —
-which are **not** part of this project. See [Open-core](#-open-core).
+**Is there a hosted edition?**
+No. A hosted edition (myeline.io) was planned but has been abandoned. This repo
+is single-user and self-hosted, and multi-tenant features — organisations, OIDC
+SSO, billing, enterprise deployment — are **not** part of it. See
+[Open-core](#-open-core).
 
 **How do I contribute?**
 See [Contributing](#-contributing) and [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -354,18 +355,19 @@ including the PR checklist, are in [**CONTRIBUTING.md**](CONTRIBUTING.md).
 ## 🛡️ Security
 
 Hardening notes and accepted trade-offs are documented in
-[**docs/SECURITY.md**](docs/SECURITY.md). Please report vulnerabilities privately
-to **hello@myeline.io** — do not open a public issue for security reports.
+[**docs/SECURITY.md**](docs/SECURITY.md). Please report vulnerabilities privately:
+open a [GitHub issue](https://github.com/ClaraVnk/myeline/issues) asking for a
+private contact channel, **without** any details of the vulnerability.
 
 ---
 
 ## 🧩 Open-core
 
 This repository is the **self-host edition**, AGPL-3.0, built for a single user
-on their own server. A separate hosted edition (myeline.io) adds multi-tenant
-features (organisations, OIDC SSO, billing, enterprise deployment) that are
-**not** part of this project. Everything documented here runs fully and without
-restriction on your own infrastructure.
+on their own server. The hosted edition (myeline.io) that was planned alongside
+it has been abandoned; multi-tenant features (organisations, OIDC SSO, billing,
+enterprise deployment) are **not** part of this project. Everything documented
+here runs fully and without restriction on your own infrastructure.
 
 ---
 
@@ -377,7 +379,8 @@ if you offer a modified Myeline as a network service, you must make your modifie
 source available to its users.
 
 A **commercial license** (dual-licensing, for use without the AGPL's
-obligations) is available — contact **hello@myeline.io**.
+obligations) is available — ask through a
+[GitHub issue](https://github.com/ClaraVnk/myeline/issues).
 
 ---
 

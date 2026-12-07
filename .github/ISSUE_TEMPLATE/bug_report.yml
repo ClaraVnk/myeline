@@ -7,7 +7,8 @@ body:
       value: |
         Thanks for taking the time to report a bug! Please do **not** include
         secrets (API keys, tokens, `CLOUD_TOKEN_KEY`) in logs you paste here.
-        Security issues should go to hello@myeline.io instead.
+        For a security issue, do not use this form: ask for a private contact channel
+        in an issue instead, without any details of the vulnerability.
   - type: textarea
     id: what-happened
     attributes:
