@@ -118,5 +118,6 @@ A maintainer will review; please be responsive to feedback. Thank you!
 ## Reporting bugs & requesting features
 
 Open an issue using the provided templates. For **security vulnerabilities**, do
-**not** open a public issue — email **hello@myeline.io** (see
+**not** post details in a public issue — open an issue asking for a private
+contact channel, without any details of the vulnerability (see
 [docs/SECURITY.md](docs/SECURITY.md)).
