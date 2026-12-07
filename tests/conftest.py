@@ -180,10 +180,18 @@ def app():
         # to MySQL (env-var loading order, late config.update, etc.), we'd
         # destroy the production database on test teardown — which has
         # already happened twice. Fail loudly instead.
-        engine_url = str(db.engine.url).lower()
-        if "sqlite" not in engine_url or ":memory:" not in engine_url:
+        #
+        # Inspect the URL object rather than its string form: SQLAlchemy 2.1
+        # percent-encodes the database component when rendering, so
+        # ":memory:" shows up as "%3Amemory%3A" in str(url).
+        engine_url = db.engine.url
+        if engine_url.get_backend_name() != "sqlite" or engine_url.database not in (
+            None,
+            "",
+            ":memory:",
+        ):
             raise RuntimeError(
-                f"Test engine bound to {engine_url!r}; refusing to run. "
+                f"Test engine bound to {engine_url.render_as_string()!r}; refusing to run. "
                 "Set DATABASE_URL=sqlite:///:memory: in the environment "
                 "before pytest is invoked."
             )
